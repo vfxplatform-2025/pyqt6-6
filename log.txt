@@ -1,0 +1,337 @@
+Invoking custom build system...
+Running build command: python /home/m83/chulho/pyqt6/6.9.1/rezbuild.py install
+Using Python: /core/Linux/APPZ/packages/python/3.13.2/bin/python3
+Cleaning build directory (preserving .rxt/.json): /home/m83/chulho/pyqt6/6.9.1/build/python-3
+Removing install directory: /core/Linux/APPZ/packages/pyqt6/6.9.1/python-3
+Removing install directory: /home/m83/packages/pyqt6/6.9.1/python-3
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip wheel PyQt6==6.9.1 --no-deps -w "/home/m83/chulho/pyqt6/6.9.1/build/python-3/wheelhouse"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+Collecting PyQt6==6.9.1
+  Using cached pyqt6-6.9.1-cp39-abi3-manylinux_2_28_x86_64.whl.metadata (2.1 kB)
+Using cached pyqt6-6.9.1-cp39-abi3-manylinux_2_28_x86_64.whl (37.8 MB)
+Saved ./wheelhouse/pyqt6-6.9.1-cp39-abi3-manylinux_2_28_x86_64.whl
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0
+[notice] To update, run: pip3.13 install --upgrade pip
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip wheel tomli --no-deps --no-binary :all: -w "/home/m83/chulho/pyqt6/6.9.1/build/python-3/wheelhouse"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+Collecting tomli
+  Using cached tomli-2.4.0-py3-none-any.whl
+Saved ./wheelhouse/tomli-2.4.0-py3-none-any.whl
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0
+[notice] To update, run: pip3.13 install --upgrade pip
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 310 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+ERROR: Could not find a version that satisfies the requirement PyQt6-sip (from versions: none)
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0
+[notice] To update, run: pip3.13 install --upgrade pip
+ERROR: No matching distribution found for PyQt6-sip
+Warning: PyQt6-sip for cp310 download failed: Command '['bash', '-lc', '/core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 310 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"']' returned non-zero exit status 1.
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 311 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+ERROR: Could not find a version that satisfies the requirement PyQt6-sip (from versions: none)
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0
+[notice] To update, run: pip3.13 install --upgrade pip
+ERROR: No matching distribution found for PyQt6-sip
+Warning: PyQt6-sip for cp311 download failed: Command '['bash', '-lc', '/core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 311 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"']' returned non-zero exit status 1.
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 312 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+ERROR: Could not find a version that satisfies the requirement PyQt6-sip (from versions: none)
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0
+[notice] To update, run: pip3.13 install --upgrade pip
+ERROR: No matching distribution found for PyQt6-sip
+Warning: PyQt6-sip for cp312 download failed: Command '['bash', '-lc', '/core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 312 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"']' returned non-zero exit status 1.
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 313 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+ERROR: Could not find a version that satisfies the requirement PyQt6-sip (from versions: none)
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0
+[notice] To update, run: pip3.13 install --upgrade pip
+ERROR: No matching distribution found for PyQt6-sip
+Warning: PyQt6-sip for cp313 download failed: Command '['bash', '-lc', '/core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m pip download PyQt6-sip --no-deps --only-binary :all: --python-version 313 --platform manylinux_2_17_x86_64 --platform linux_x86_64 -d "/home/m83/chulho/pyqt6/6.9.1/build/python-3/sip_wheels"']' returned non-zero exit status 1.
+Built wheels: ['/home/m83/chulho/pyqt6/6.9.1/build/python-3/wheelhouse/pyqt6-6.9.1-cp39-abi3-manylinux_2_28_x86_64.whl', '/home/m83/chulho/pyqt6/6.9.1/build/python-3/wheelhouse/tomli-2.4.0-py3-none-any.whl']
+PyQt6-sip wheels: []
+Installing wheel: pyqt6-6.9.1-cp39-abi3-manylinux_2_28_x86_64.whl
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m zipfile -e "/home/m83/chulho/pyqt6/6.9.1/build/python-3/wheelhouse/pyqt6-6.9.1-cp39-abi3-manylinux_2_28_x86_64.whl" "/core/Linux/APPZ/packages/pyqt6/6.9.1/python-3/lib/python3/site-packages"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+Installing wheel: tomli-2.4.0-py3-none-any.whl
+[RUN] /core/Linux/APPZ/packages/python/3.13.2/bin/python3 -m zipfile -e "/home/m83/chulho/pyqt6/6.9.1/build/python-3/wheelhouse/tomli-2.4.0-py3-none-any.whl" "/core/Linux/APPZ/packages/pyqt6/6.9.1/python-3/lib/python3/site-packages"  (cwd=None)
++++++++  M83 VFX studio  +++++++
+ stableDiff   : StableDiffusion Default
+ stableXL     : StableDiffusion ComfyUI
+ unreal : Unreal Engine 5.3
+ m24    : Maya 2024
+ m23    : Maya 2023
+ m8     : Maya 2018
+ smash  : auto ref change in Maya
+ mari6  : mari 6
+ texi   : Texture Image Convert Tool
+ 3de6   : 3DEqualizer4 r6b3
+ 3de8   : 3DEqualizer4 r8b12
+ n14    : Nuke14
+ h953   : Houdini19.5.303
+ h95    : Houdini19.5.435
+ h957   : Houdini19.5.752
+ h25    : Houdini20.5.278
+ sub    : substance
+ st     : SpeedTree
+ rv     : rvplayer
+ vlc    : VLC Player
+ hi     : hiero
+ mr     : make mov review
+ yslow  : checking system
+ kfarm  : Kill Render farm Process
+ his    : Win show path To Linux show path
+ lin    : Win show path To Linux show path
+ lnl    : lists up Nuke Read Nodes
+ sw     : Install Software
+ onion  : onion
+ manday : mandayManager (Timelog)
++++++++++++++++++++++++++++++++++++
+PART_NAME is None
+[rocky9]
+Copying package.py -> /core/Linux/APPZ/packages/pyqt6/6.9.1/package.py
+Touching build marker: /home/m83/chulho/pyqt6/6.9.1/build/python-3/build.rxt
+pyqt6-6.9.1 build/install complete: /core/Linux/APPZ/packages/pyqt6/6.9.1/python-3
+
+================================================================================
+Build Summary
+================================================================================
+
+All 1 build(s) were successful.
+
